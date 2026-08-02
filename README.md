@@ -15,7 +15,7 @@
 详见 [LICENSE](./LICENSE) 文件。
 
 # Word-CSV-table
-你可以向这款软件中导入 CSV 文件（https://github.com/luminyth-a/Simple_Word_Learning_System）
+你可以向这款背单词软件中导入 CSV 文件（https://github.com/luminyth-a/Simple_Word_Learning_System）(背单词软件必须是4.0的版本)
 
 ## License
 
@@ -34,4 +34,4 @@ When using this data, you must:
 See the [LICENSE](./LICENSE) file for details.
 
 # Word-CSV-table
-You can import CSV files into this software（https://github.com/luminyth-a/Simple_Word_Learning_System）
+You can import a CSV file into this vocabulary learning app (https://github.com/luminyth-a/Simple_Word_Learning_System) (the app must be version 4.0).
