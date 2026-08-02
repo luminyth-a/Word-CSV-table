@@ -15,7 +15,7 @@
 详见 [LICENSE](./LICENSE) 文件。
 
 # Word-CSV-table
-你可以向这款背单词软件中导入 CSV 文件（https://github.com/luminyth-a/Simple_Word_Learning_System）(背单词软件必须是4.0的版本)
+你可以向这款背单词软件中导入 CSV 文件（https://github.com/luminyth-a/Simple_Word_Learning_System） (背单词软件必须是4.0的版本)
 
 ## License
 
